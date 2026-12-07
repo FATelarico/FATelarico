@@ -85,19 +85,23 @@ You can click the Preview link to take a look at your changes.
   </a>
 </p>
 
+<div align="center">
+
 <h3 align="center">OSs</h3>
 
-<div align="center">
-  
-|Kernel|Distro|Desktop Environment|
-|:----:|:----:|:------:|
-|<img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/linux.png"  width="40" height="40"/>|<a href="https://www.debian.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/debian.svg" alt="Debian" width="40" height="40"/></a>|<a href="https://kde.org/" target="_blank" rel="noreferrer"><img src="https://develop.kde.org/img/kde-logo-white-blue-rounded-source.svg" alt="KDE" width="40" height="40"/></a>&nbsp;<a href="https://cinnamon-spices.linuxmint.com/" target="_blank" rel="noreferrer"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Cinnamon-logo.svg/250px-Cinnamon-logo.svg.png" alt="Cinnamon" width="40" height="40"/></a>|
-|<img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/linux.png"  width="40" height="40"/>|<a href="https://proxmox.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/proxmox.svg" alt="Proxmox" width="40" height="40"/></a>||
+|Kernel|OSs|
+|---|---------|
+|<img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/linux.png"  width="40" height="40"/>|<a href="https://www.debian.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/debian.svg" alt="Debian" width="40" height="40"/></a> <a href="https://proxmox.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/proxmox.svg" alt="Proxmox" width="40" height="40"/></a> <a href="https://dietpi.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/dietpi.webp" alt="DietPi" width="40" height="40"/></a>|
 |<img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/freebsd.png"  width="40" height="40"/>|<a href="https://opnsense.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/opnsense.svg" alt="OPNsense" width="40" height="40"/></a>|
-|<img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/linux.png"  width="40" height="40"/>|<a href="https://dietpi.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/dietpi.webp" alt="DietPi" width="40" height="40"/></a>|<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" width="40" height="40"/>|
-|<img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/windows-terminal.png"  width="40" height="40"/>|<a href="https://ntdotdev.wordpress.com/2024/01/08/the-complete-tiny10-and-tiny11-list/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/microsoft-windows.png" alt="Tiny 11" width="40" height="40"/></a>|
+||<a href="https://ntdotdev.wordpress.com/2024/01/08/the-complete-tiny10-and-tiny11-list/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/microsoft-windows.png" alt="Tiny 11" width="40" height="40"/></a>|
+
+<h3 align="center">Desktop Environments</h3>
+
+<a href="https://system76.com/cosmic" target="_blank" rel="noreferrer"><img src="https://pbs.twimg.com/profile_images/1805631122232999936/tzSYI2hl_200x200.png" alt="Cosmic Desktop" width="40" height="40"/></a>&nbsp;<a href="https://cinnamon-spices.linuxmint.com/" target="_blank" rel="noreferrer"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Cinnamon-logo.svg/250px-Cinnamon-logo.svg.png" alt="Cinnamon" width="40" height="40"/></a>
 
 </div>
+
+
 
 ## Making
 
@@ -121,6 +125,7 @@ You can click the Preview link to take a look at your changes.
 
 |Logo|Name|Language/s|Online Sources|Version|
 |:--:|:---|:--------:|:------------:|:-----:|
+|<img src="https://github.com/user-attachments/assets/8e9ebd8d-4b92-4b65-8443-7b982b13ef63" height="32"/>|conky-wayland-nvml|<img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="24" height="24"/>&nbsp;<img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/python.svg" alt="Python" width="24" height="24"/>|<a href="https://www.fatelarico.eu/conky-wayland-nvml/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/debian.svg" alt='APT repository' width="24" height="24"/></a>&nbsp;<a href="https://github.com/FATelarico/conky-wayland-nvml" target="_blank"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/github.svg" height="24"/><a>|<img src="https://img.shields.io/github/v/tag/FATelarico/conky-wayland-nvml"/>|
 |<img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/nordvpn.svg" alt="NordVPN" width="32" height="32"/>|nordvpn-bypass|<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" width="24" height="24"/>|<a href="https://github.com/FATelarico/nordvpn-bypass"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/github.svg" height="24"/></a>|<img src="https://img.shields.io/github/v/tag/FATelarico/nordvpn-bypass"/>|
 |<img src="https://raw.githubusercontent.com/FATelarico/PDFutils/refs/heads/main/media/pdfutils.png" width="32" height="32"/>|PDFutils|<img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="24" height="24"/>&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/qt/qt-original.svg" alt="Qt" width="24" height="24"/>|<a href="https://github.com/FATelarico/PDFutils"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/github.svg" height="24"/></a>|<img src="https://img.shields.io/github/v/tag/FATelarico/PDFutils"/>|
 |<img height="32" src="https://raw.githubusercontent.com/FATelarico/EuropassXML_to_ReactiveResumeJSON/refs/heads/main/200_media/211_png/transform.png"/>|Europass `XML` to ReactiveResume `JSON`|<img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/python.svg" alt="Python" width="24" height="24"/>&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" width="24" height="24"/>|<a href="https://github.com/FATelarico/EuropassXML_to_ReactiveResumeJSON"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/github.svg" height="24"/></a>&nbsp;<a href="https://pypi.org/project/europassxml-to-reactiveresumejson/"><img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/pypi/pypi-original.svg" height="24"/></a>|<img src="https://img.shields.io/github/v/tag/FATelarico/EuropassXML_to_ReactiveResumeJSON"/>|
