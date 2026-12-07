@@ -48,59 +48,59 @@ You can click the Preview link to take a look at your changes.
   <details align="center">
     <summary><h3 align="center">Tools</h3></summary>
   
-    <a href="https://www.rstudio.com/products/rstudio/" target="_blank" rel="noreferrer">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rstudio/rstudio-original.svg" alt="RStudio" width="40" height="40"/>
-    </a> 
-    &nbsp;
-    <a href="https://posit.co/products/ide/positron" target="_blank" rel="noreferrer">
-      <img src="https://github.com/posit-dev/positron/raw/main/positron-product-icons/positron.png" alt="Spyder IDE" width="40" height="40"/>
-    </a>
-    &nbsp;
-    <a href="https://sourcegit-scm.github.io/" target="_blank" rel="noreferrer">
-      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/git.png" alt="SourceGit" width="40" height="40"/>
-    </a>
-    &nbsp;
-    <a href="https://www.qt.io/development/tools/qt-creator-ide" target="_blank" rel="noreferrer">
-      <img src="https://github.com/devicons/devicon/blob/master/icons%2Fqt%2Fqt-original.svg" alt="QtCreator" width="40" height="40"/>
-    </a> 
-    &nbsp;
-    <a href="https://nginx.org/" target="_blank" rel="noreferrer">
-      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/nginx-proxy-manager.svg" alt="Nginx Proxy Manager" width="40" height="40"/>
-    </a>
-    &nbsp;
-    <a href="https://www.gimp.org/" target="_blank" rel="noreferrer">
-      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/gimp.svg" alt="GIMP" width="40" height="40"/>
-    </a>
-    &nbsp;
-    <a href="https://www.cloudflare.com/en-gb/" target="_blank" rel="noreferrer">
-      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/cloudflare-zero-trust.svg" alt="Cloudflare" width="40" height="40"/>
-    </a>
-    &nbsp;
-    <a href="https://openai.com/codex" target="_blank" rel="noreferrer">
-      <img src="https://raw.githubusercontent.com/ilysenko/codex-desktop-linux/refs/heads/main/assets/codex.png" alt="Codex" width="40" height="40"/>
-    </a>
-    &nbsp;
-    <a href="https://podman.io/" target="_blank" rel="noreferrer">
-      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/podman.svg" alt="Podman" width="40" height="40"/>
-    </a>
-  </details>
+  <a href="https://www.rstudio.com/products/rstudio/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rstudio/rstudio-original.svg" alt="RStudio" width="40" height="40"/>
+  </a> 
+  &nbsp;
+  <a href="https://posit.co/products/ide/positron" target="_blank" rel="noreferrer">
+    <img src="https://github.com/posit-dev/positron/raw/main/positron-product-icons/positron.png" alt="Spyder IDE" width="40" height="40"/>
+  </a>
+  &nbsp;
+  <a href="https://sourcegit-scm.github.io/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/git.png" alt="SourceGit" width="40" height="40"/>
+  </a>
+  &nbsp;
+  <a href="https://www.qt.io/development/tools/qt-creator-ide" target="_blank" rel="noreferrer">
+    <img src="https://github.com/devicons/devicon/blob/master/icons%2Fqt%2Fqt-original.svg" alt="QtCreator" width="40" height="40"/>
+  </a> 
+  &nbsp;
+  <a href="https://nginx.org/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/nginx-proxy-manager.svg" alt="Nginx Proxy Manager" width="40" height="40"/>
+  </a>
+  &nbsp;
+  <a href="https://www.gimp.org/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/gimp.svg" alt="GIMP" width="40" height="40"/>
+  </a>
+  &nbsp;
+  <a href="https://www.cloudflare.com/en-gb/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/cloudflare-zero-trust.svg" alt="Cloudflare" width="40" height="40"/>
+  </a>
+  &nbsp;
+  <a href="https://openai.com/codex" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/ilysenko/codex-desktop-linux/refs/heads/main/assets/codex.png" alt="Codex" width="40" height="40"/>
+  </a>
+  &nbsp;
+  <a href="https://podman.io/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/podman.svg" alt="Podman" width="40" height="40"/>
+  </a>
+</details>
     
   
   
-  <details align="center">
-    <summary><h3 align="center">OSs</h3></summary>
+<details align="center">
+  <summary><h3 align="center">OSs</h3></summary>
+
+  |Kernel|OSs|
+  |---|---------|
+  |<img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/linux.png"  width="40" height="40"/>|<a href="https://www.debian.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/debian.svg" alt="Debian" width="40" height="40"/></a> <a href="https://proxmox.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/proxmox.svg" alt="Proxmox" width="40" height="40"/></a> <a href="https://dietpi.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/dietpi.webp" alt="DietPi" width="40" height="40"/></a>|
+  |<img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/freebsd.png"  width="40" height="40"/>|<a href="https://opnsense.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/opnsense.svg" alt="OPNsense" width="40" height="40"/></a>|
+  ||<a href="https://ntdotdev.wordpress.com/2024/01/08/the-complete-tiny10-and-tiny11-list/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/microsoft-windows.png" alt="Tiny 11" width="40" height="40"/></a>|
   
-    |Kernel|OSs|
-    |---|---------|
-    |<img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/linux.png"  width="40" height="40"/>|<a href="https://www.debian.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/debian.svg" alt="Debian" width="40" height="40"/></a> <a href="https://proxmox.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/proxmox.svg" alt="Proxmox" width="40" height="40"/></a> <a href="https://dietpi.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/dietpi.webp" alt="DietPi" width="40" height="40"/></a>|
-    |<img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/freebsd.png"  width="40" height="40"/>|<a href="https://opnsense.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/opnsense.svg" alt="OPNsense" width="40" height="40"/></a>|
-    ||<a href="https://ntdotdev.wordpress.com/2024/01/08/the-complete-tiny10-and-tiny11-list/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/microsoft-windows.png" alt="Tiny 11" width="40" height="40"/></a>|
-    
-    <h3 align="center">Desktop Environments</h3>
-    
-    <a href="https://system76.com/cosmic" target="_blank" rel="noreferrer"><img src="https://pbs.twimg.com/profile_images/1805631122232999936/tzSYI2hl_200x200.png" alt="Cosmic Desktop" width="40" height="40"/></a>&nbsp;<a href="https://cinnamon-spices.linuxmint.com/" target="_blank" rel="noreferrer"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Cinnamon-logo.svg/250px-Cinnamon-logo.svg.png" alt="Cinnamon" width="40" height="40"/></a>
+  <h3 align="center">Desktop Environments</h3>
   
-  </details>
+  <a href="https://system76.com/cosmic" target="_blank" rel="noreferrer"><img src="https://pbs.twimg.com/profile_images/1805631122232999936/tzSYI2hl_200x200.png" alt="Cosmic Desktop" width="40" height="40"/></a>&nbsp;<a href="https://cinnamon-spices.linuxmint.com/" target="_blank" rel="noreferrer"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Cinnamon-logo.svg/250px-Cinnamon-logo.svg.png" alt="Cinnamon" width="40" height="40"/></a>
+
+</details>
 
 ## Making
   
