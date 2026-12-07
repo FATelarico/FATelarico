@@ -52,10 +52,6 @@ You can click the Preview link to take a look at your changes.
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rstudio/rstudio-original.svg" alt="RStudio" width="40" height="40"/>
   </a> 
   &nbsp;
-  <a href="https://posit.co/products/ide/positron" target="_blank" rel="noreferrer">
-    <img src="https://github.com/posit-dev/positron/raw/main/positron-product-icons/positron.png" alt="Spyder IDE" width="40" height="40"/>
-  </a>
-  &nbsp;
   <a href="https://sourcegit-scm.github.io/" target="_blank" rel="noreferrer">
     <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/git.png" alt="SourceGit" width="40" height="40"/>
   </a>
