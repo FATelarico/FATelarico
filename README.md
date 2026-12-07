@@ -89,6 +89,7 @@ You can click the Preview link to take a look at your changes.
   
 <details align="center">
   <summary><h3 align="center">OSs</h3></summary>
+  <div align="center">
 
   |Kernel|OSs|
   |---|---------|
@@ -96,10 +97,12 @@ You can click the Preview link to take a look at your changes.
   |<img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/freebsd.png"  width="40" height="40"/>|<a href="https://opnsense.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/opnsense.svg" alt="OPNsense" width="40" height="40"/></a>|
   ||<a href="https://ntdotdev.wordpress.com/2024/01/08/the-complete-tiny10-and-tiny11-list/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/microsoft-windows.png" alt="Tiny 11" width="40" height="40"/></a>|
   
+  
   <h3 align="center">Desktop Environments</h3>
   
   <a href="https://system76.com/cosmic" target="_blank" rel="noreferrer"><img src="https://pbs.twimg.com/profile_images/1805631122232999936/tzSYI2hl_200x200.png" alt="Cosmic Desktop" width="40" height="40"/></a>&nbsp;<a href="https://cinnamon-spices.linuxmint.com/" target="_blank" rel="noreferrer"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Cinnamon-logo.svg/250px-Cinnamon-logo.svg.png" alt="Cinnamon" width="40" height="40"/></a>
 
+  </div>
 </details>
 
 ## Making
